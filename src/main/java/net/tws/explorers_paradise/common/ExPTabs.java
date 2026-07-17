@@ -25,5 +25,6 @@ public class ExPTabs {
                 output.accept(ExPBlocks.PINE_WOOD_ITEM.get());
                 output.accept(ExPBlocks.STRIPPED_PINE_LOG_ITEM.get());
                 output.accept(ExPBlocks.STRIPPED_PINE_WOOD_ITEM.get());
+                output.accept(ExPBlocks.PINE_PLANKS_ITEM.get());
             }).build());
 }

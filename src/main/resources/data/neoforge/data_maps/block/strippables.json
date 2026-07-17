@@ -1,0 +1,10 @@
+{
+  "values": {
+    "explorers_paradise:pine_log": {
+      "stripped_block": "explorers_paradise:stripped_pine_log"
+    },
+    "explorers_paradise:pine_wood": {
+      "stripped_block": "explorers_paradise:stripped_pine_wood"
+    }
+  }
+}
