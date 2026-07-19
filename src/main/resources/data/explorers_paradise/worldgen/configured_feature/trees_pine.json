@@ -4,15 +4,15 @@
     "default": "explorers_paradise:pine_tree_checked",
     "features": [
       {
-        "chance": 0.025641026,
+        "chance": 0.02,
         "feature": "explorers_paradise:tall_pine_tree_checked"
       },
       {
-        "chance": 0.025641026,
+        "chance": 0.03,
         "feature": "minecraft:mega_pine_checked"
       },
       {
-        "chance": 0.025641026,
+        "chance": 0.03,
         "feature": "minecraft:mega_spruce_checked"
       }
     ]

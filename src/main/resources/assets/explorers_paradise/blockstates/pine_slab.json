@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "explorers_paradise:block/pine_slab"
+    },
+    "type=double": {
+      "model": "explorers_paradise:block/pine_planks"
+    },
+    "type=top": {
+      "model": "explorers_paradise:block/pine_slab_top"
+    }
+  }
+}

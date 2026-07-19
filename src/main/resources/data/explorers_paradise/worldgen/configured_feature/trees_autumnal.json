@@ -4,11 +4,11 @@
     "default": "explorers_paradise:oak_orange",
     "features": [
       {
-        "chance": 0.2,
+        "chance": 0.3,
         "feature": "explorers_paradise:birch_autumnal_bees"
       },
       {
-        "chance": 0.2,
+        "chance": 0.3,
         "feature": "explorers_paradise:oak_red"
       },
       {
@@ -18,6 +18,10 @@
       {
         "chance": 0.1,
         "feature": "explorers_paradise:fancy_oak_red"
+      },
+      {
+        "chance": 0.3,
+        "feature": "minecraft:oak"
       }
     ]
   }

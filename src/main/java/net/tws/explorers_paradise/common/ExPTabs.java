@@ -26,5 +26,13 @@ public class ExPTabs {
                 output.accept(ExPBlocks.STRIPPED_PINE_LOG_ITEM.get());
                 output.accept(ExPBlocks.STRIPPED_PINE_WOOD_ITEM.get());
                 output.accept(ExPBlocks.PINE_PLANKS_ITEM.get());
+                output.accept(ExPBlocks.PINE_STAIRS_ITEM.get());
+                output.accept(ExPBlocks.PINE_SLAB_ITEM.get());
+                output.accept(ExPBlocks.PINE_FENCE_ITEM.get());
+                output.accept(ExPBlocks.PINE_FENCE_GATE_ITEM.get());
+                output.accept(ExPBlocks.PINE_DOOR_ITEM.get());
+                output.accept(ExPBlocks.PINE_TRAPDOOR_ITEM.get());
+                output.accept(ExPBlocks.PINE_PRESSURE_PLATE_ITEM.get());
+                output.accept(ExPBlocks.PINE_BUTTON_ITEM.get());
             }).build());
 }
