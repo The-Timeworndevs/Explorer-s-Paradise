@@ -6,10 +6,10 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.tws.explorers_paradise.ExPMain;
+import net.tws.explorers_paradise.ExplorersParadise;
 
 public class ExPTabs {
-    public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ExPMain.MODID);
+    public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ExplorersParadise.MODID);
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXPLORERS_PARADISE = CREATIVE_MODE_TABS.register("explorers_paradise", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.explorers_paradise.main"))

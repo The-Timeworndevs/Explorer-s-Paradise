@@ -11,9 +11,9 @@ import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
-@Mod(value = ExPMain.MODID, dist = Dist.CLIENT)
+@Mod(value = ExplorersParadise.MODID, dist = Dist.CLIENT)
 // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-@EventBusSubscriber(modid = ExPMain.MODID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = ExplorersParadise.MODID, value = Dist.CLIENT)
 public class ExPClient {
     public ExPClient(ModContainer container) {
         // Allows NeoForge to create a config screen for this mod's configs.
@@ -25,7 +25,7 @@ public class ExPClient {
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
         // Some client setup code
-        ExPMain.LOGGER.info("HELLO FROM CLIENT SETUP");
-        ExPMain.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+        ExplorersParadise.LOGGER.info("HELLO FROM CLIENT SETUP");
+        ExplorersParadise.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
     }
 }

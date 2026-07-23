@@ -13,11 +13,11 @@ import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.tws.explorers_paradise.ExPMain;
+import net.tws.explorers_paradise.ExplorersParadise;
 import net.tws.explorers_paradise.common.blocks.*;
 
 public class ExPBlocks {
-    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ExPMain.MODID);
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ExplorersParadise.MODID);
 
     //Boolean to prevent suffocation
     private static boolean never(BlockState state, BlockGetter blockGetter, BlockPos pos) {
@@ -28,9 +28,13 @@ public class ExPBlocks {
 
     //Vanilla Block Variants
     public static final DeferredBlock<FlammableLeavesBlock> BROWN_SPRUCE_LEAVES = BLOCKS.register("brown_spruce_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BROWN).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
+    public static final DeferredBlock<SaplingBlock> BROWN_SPRUCE_SAPLING = BLOCKS.register("brown_spruce_sapling", ()-> new SaplingBlock());
     public static final DeferredBlock<FlammableLeavesBlock> YELLOW_BIRCH_LEAVES = BLOCKS.register("yellow_birch_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.YELLOW).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
+    public static final DeferredBlock<SaplingBlock> YELLOW_BIRCH_SAPLING = BLOCKS.register("yellow_birch_sapling", ()-> new SaplingBlock());
     public static final DeferredBlock<FlammableLeavesBlock> ORANGE_OAK_LEAVES = BLOCKS.register("orange_oak_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.ORANGE).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
+    public static final DeferredBlock<SaplingBlock> ORANGE_OAK_SAPLING = BLOCKS.register("orange_oak_sapling", ()-> new SaplingBlock());
     public static final DeferredBlock<FlammableLeavesBlock> RED_OAK_LEAVES = BLOCKS.register("red_oak_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.RED).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
+    public static final DeferredBlock<SaplingBlock> RED_OAK_SAPLING = BLOCKS.register("red_oak_sapling", ()-> new SaplingBlock());
 
     //Custom Wood Types
 
