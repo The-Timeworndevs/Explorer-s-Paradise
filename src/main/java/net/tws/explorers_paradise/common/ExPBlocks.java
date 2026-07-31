@@ -33,9 +33,9 @@ public class ExPBlocks {
     public static final DeferredBlock<FlammableLeavesBlock> YELLOW_BIRCH_LEAVES = BLOCKS.register("yellow_birch_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.YELLOW).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
     public static final DeferredBlock<SaplingBlock> YELLOW_BIRCH_SAPLING = BLOCKS.register("yellow_birch_sapling", ()-> new SaplingBlock(ExPTreeGrowers.YELLOW_BIRCH, BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SAPLING)));
     public static final DeferredBlock<FlammableLeavesBlock> ORANGE_OAK_LEAVES = BLOCKS.register("orange_oak_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.ORANGE).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
-    //public static final DeferredBlock<SaplingBlock> ORANGE_OAK_SAPLING = BLOCKS.register("orange_oak_sapling", ()-> new SaplingBlock());
+    public static final DeferredBlock<SaplingBlock> ORANGE_OAK_SAPLING = BLOCKS.register("orange_oak_sapling", ()-> new SaplingBlock(ExPTreeGrowers.ORANGE_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
     public static final DeferredBlock<FlammableLeavesBlock> RED_OAK_LEAVES = BLOCKS.register("red_oak_leaves", ()-> new FlammableLeavesBlock(BlockBehaviour.Properties.of().mapColor(DyeColor.RED).strength(0.2f).randomTicks().noOcclusion().isValidSpawn(Blocks::ocelotOrParrot).isSuffocating(ExPBlocks::never).sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY).isRedstoneConductor(ExPBlocks::never)));
-    //public static final DeferredBlock<SaplingBlock> RED_OAK_SAPLING = BLOCKS.register("red_oak_sapling", ()-> new SaplingBlock());
+    public static final DeferredBlock<SaplingBlock> RED_OAK_SAPLING = BLOCKS.register("red_oak_sapling", ()-> new SaplingBlock(ExPTreeGrowers.RED_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
 
     //Custom Wood Types
 
@@ -64,7 +64,9 @@ public class ExPBlocks {
     public static final DeferredItem<BlockItem> YELLOW_BIRCH_LEAVES_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("yellow_birch_leaves", YELLOW_BIRCH_LEAVES);
     public static final DeferredItem<BlockItem> YELLOW_BIRCH_SAPLING_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("yellow_birch_sapling", YELLOW_BIRCH_SAPLING);
     public static final DeferredItem<BlockItem> ORANGE_OAK_LEAVES_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("orange_oak_leaves", ORANGE_OAK_LEAVES);
+    public static final DeferredItem<BlockItem> ORANGE_OAK_SAPLING_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("orange_oak_sapling", ORANGE_OAK_SAPLING);
     public static final DeferredItem<BlockItem> RED_OAK_LEAVES_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("red_oak_leaves", RED_OAK_LEAVES);
+    public static final DeferredItem<BlockItem> RED_OAK_SAPLING_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("red_oak_sapling", RED_OAK_SAPLING);
 
     //Custom Wood Types
     public static final DeferredItem<BlockItem> PINE_LEAVES_ITEM = ExPItems.ITEMS.registerSimpleBlockItem("pine_leaves", PINE_LEAVES);
