@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "explorers_paradise:block/pine_leaves"
+  }
+}

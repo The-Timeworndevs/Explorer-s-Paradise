@@ -13,6 +13,7 @@ import net.minecraft.world.level.block.Block;
 import org.jspecify.annotations.NonNull;
 
 import static net.minecraft.client.data.models.model.TextureMapping.getBlockTexture;
+import static net.minecraft.client.data.models.model.TextureMapping.top;
 import static net.minecraft.client.data.models.model.TexturedModel.createDefault;
 import static net.tws.explorers_paradise.client.datagen.Models.*;
 import static net.tws.explorers_paradise.common.init.ExPaBlocks.*;
@@ -46,7 +47,7 @@ public class ModelProvider extends FabricModelProvider {
         blockModelGenerators.woodProvider(PINE_LOG).wood(PINE_WOOD).log(PINE_LOG);
         blockModelGenerators.woodProvider(STRIPPED_PINE_LOG).wood(STRIPPED_PINE_WOOD).log(STRIPPED_PINE_LOG);
 
-        blockModelGenerators.createTintedLeaves(PINE_LEAVES, );
+        blockModelGenerators.createTintedLeaves(PINE_LEAVES, TexturedModel.LEAVES, -3036204);
 
         blockModelGenerators.family(PINE_PLANKS)
                 .slab(PINE_SLAB)

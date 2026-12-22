@@ -22,6 +22,7 @@ public class ExPaTabs {
             .displayItems(((parameters, output) -> {
                 output.accept(PINE_LOG);
                 output.accept(PINE_WOOD);
+                output.accept(PINE_LEAVES);
                 output.accept(STRIPPED_PINE_LOG);
                 output.accept(STRIPPED_PINE_WOOD);
                 output.accept(PINE_PLANKS);

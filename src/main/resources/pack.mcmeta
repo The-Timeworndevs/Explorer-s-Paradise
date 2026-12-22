@@ -1,0 +1,7 @@
+{
+  "pack":{
+    "description":"This tells Spyglass to shut up about some annoying things, this file has no other purpose",
+    "min_format": 121,
+    "max_format": 121
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "minecraft:trees_taiga",
+  "features": [
+    {
+      "chance": 0.0125,
+      "feature": "minecraft:fallen_birch_tree"
+    },
+    {
+      "chance": 0.2,
+      "feature": "minecraft:birch_bees_0002"
+    },
+    {
+      "chance": 0.1,
+      "feature": "minecraft:birch_bees_0002"
+    }
+  ]
+}
