@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+        "explorers_paradise:overworld/cold/boreal_forest",
+        "explorers_paradise:overworld/temperate/woodland",
+        "explorers_paradise:overworld/warm/rainforest"
+    ]
+}

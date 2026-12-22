@@ -1,0 +1,12 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "minecraft:forest",
+  "replacement": "explorers_paradise:overworld/warm/rainforest",
+  "parameters": {
+    "humidity": {
+      "min_inclusive": -0.05,
+      "max_inclusive": 1.0
+    }
+  }
+}

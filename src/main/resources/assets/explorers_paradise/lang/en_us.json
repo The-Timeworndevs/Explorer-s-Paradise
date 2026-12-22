@@ -16,5 +16,7 @@
 
   "itemGroup.explorers_paradise.explorers_paradise": "Explorer's Paradise",
 
-  "biome.explorers_paradise.boreal_forest": "[ExPa] Boreal Forest"
+  "biome.explorers_paradise.overworld/cold/boreal_forest": "[ExPa] Boreal Forest",
+  "biome.explorers_paradise.overworld/temperate/woodland": "[ExPa] Woodland",
+  "biome.explorers_paradise.overworld/warm/rainforest": "[ExPa] Rainforest"
 }

@@ -2,7 +2,7 @@
   "type": "lithostitched:replace_partially",
   "dimension": "minecraft:overworld",
   "targets": "minecraft:taiga",
-  "replacement": "explorers_paradise:boreal_forest",
+  "replacement": "explorers_paradise:overworld/cold/boreal_forest",
   "parameters": {
     "temperature": {
       "max_inclusive": -0.18
