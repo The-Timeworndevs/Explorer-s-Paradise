@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "explorers_paradise",
+	"version": "${version}",
+	"name": "Explorer's Paradise",
+	"description": "Explorer's Paradise, a biome mod for Fabric, with a goal to make the biomes feel more vanilla-like, unlike many standard biome mods (BOP, Regions Unexplored, etc...), many biomes don't even use modded blocks or features!",
+	"authors": [
+		"VoxelDragon6 (Lead)"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/explorers_paradise/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tws.explorers_paradise.Main"
+		],
+		"client": [
+			"net.tws.explorers_paradise.client.Client"
+		],
+		"fabric-datagen": [
+			"net.tws.explorers_paradise.client.Datagen"
+		]
+	},
+	"mixins": [
+		"explorers_paradise.mixins.json",
+		{
+			"config": "explorers_paradise.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

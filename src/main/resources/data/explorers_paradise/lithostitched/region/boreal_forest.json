@@ -1,8 +1,0 @@
-{
-  "dimension": "minecraft:overworld",
-  "biomes": [
-    "minecraft:birch_forest",
-    "minecraft:taiga"
-  ],
-  "weight": 100
-}

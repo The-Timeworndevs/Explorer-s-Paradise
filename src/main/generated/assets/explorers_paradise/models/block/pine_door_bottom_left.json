@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "explorers_paradise:block/pine_door_bottom",
+    "top": "explorers_paradise:block/pine_door_top"
+  }
+}
