@@ -4,8 +4,12 @@
   "targets": "minecraft:forest",
   "replacement": "explorers_paradise:overworld/warm/rainforest",
   "parameters": {
+    "temperature": {
+      "min_inclusive": 0.0,
+      "max_inclusive": 1.0
+    },
     "humidity": {
-      "min_inclusive": -0.05,
+      "min_inclusive": -0.1,
       "max_inclusive": 1.0
     }
   }

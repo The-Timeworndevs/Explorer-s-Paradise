@@ -5,7 +5,12 @@
   "replacement": "explorers_paradise:overworld/temperate/woodland",
   "parameters": {
     "temperature": {
-      "min_inclusive": -0.2
+      "min_inclusive": 0.0,
+      "max_inclusive": 1.0
+    },
+    "humidity": {
+      "min_inclusive": -0.2,
+      "max_inclusive": 0.1
     }
   }
 }
